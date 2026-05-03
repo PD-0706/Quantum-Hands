@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  font-family: monospace;
+}
+
+#cam,
+#fx {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#cam {
+  transform: scaleX(-1);
+}
+
+#fx {
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+#hud {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  color: rgba(102, 204, 153, 0.5);
+  text-shadow: 0 0 4px #0a3;
+  z-index: 10;
+  pointer-events: none;
+  letter-spacing: 2px;
+}
+
+#start {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle, #101030, #000);
+  z-index: 20;
+}
+
+#start button {
+  background: transparent;
+  border: 1px solid #0ff;
+  color: #0ff;
+  padding: 18px 36px;
+  font-family: monospace;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  box-shadow:
+    0 0 10px #0ff inset,
+    0 0 12px #0ff;
+  transition: 0.3s;
+}
+
+#start button:hover {
+  box-shadow:
+    0 0 20px #0ff inset,
+    0 0 25px #0ff;
+}
+#gestureMsg {
+  position: fixed;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #0ff;
+  font-size: 2rem;
+  letter-spacing: 3px;
+  text-shadow:
+    0 0 10px #0ff,
+    0 0 20px #0ff;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
